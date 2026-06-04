@@ -1,4 +1,4 @@
-# Currently learning C# 
+# Currently learning Python
 <!--
 **p4fu/p4fu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
